@@ -48,7 +48,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       - name: Build container image without publishing
         uses: docker/build-push-action@v6
@@ -94,7 +94,7 @@ jobs:
         run: echo "name=docker.io/${DOCKERHUB_USERNAME,,}/travel-with-kst" >> "$GITHUB_OUTPUT"
 
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v3
